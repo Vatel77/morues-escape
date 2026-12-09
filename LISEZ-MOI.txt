@@ -1,4 +1,4 @@
-LE TERRIER DE CAROLINE — mode d'emploi du site
+LE TRÉSOR DE CAROLINE — mode d'emploi du site
 =================================================
 
 Le dossier contient tout le site : index.html et le dossier « videos ».
@@ -16,9 +16,9 @@ Vercel donne une adresse du type  https://terrier-caroline.vercel.app
 
 2. LES TROIS LIENS
 ------------------
-  Joueurs (QR code)  :  https://VOTRE-ADRESSE/
-  Télé du salon      :  https://VOTRE-ADRESSE/?r=tv
-  Guillaume (MJ)     :  https://VOTRE-ADRESSE/?r=mj      mot de passe : noel
+  Joueurs (QR code)  :  https://morues-escape-r6fw.vercel.app//
+  Télé du salon      :  https://morues-escape-r6fw.vercel.app//?r=tv
+  Guillaume (MJ)     :  https://morues-escape-r6fw.vercel.app//?r=mj      mot de passe : noel
 
 Sur la télé : ouvrir le lien télé dans le navigateur, puis appuyer sur
 « Activer l'écran » avec la télécommande (indispensable pour le son).

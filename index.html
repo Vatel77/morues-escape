@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0f1b33">
-<title>Le Terrier de Caroline</title>
+<title>Le Trésor de Caroline</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -2415,7 +2415,7 @@ var qrcode = function() {
 
 </script>
 <script>
-/* Le Terrier de Caroline — escape game du réveillon
+/* Le Trésor de Caroline — escape game du réveillon
    Synchronisation : chaque appareil publie des « événements » sur un canal ntfy
    et rejoue tout l'historique du canal pour reconstruire le même état. */
 (function () {
@@ -2485,7 +2485,7 @@ var qrcode = function() {
     'RÉVEILLON', 'ÉTOILE', 'ILLUMINATIONS', 'FLOCON', 'ELFE', 'ÉTINCELLE'];
 
   var ETAPES = [
-    { id: 'accueil', titre: 'Le Terrier de Caroline', lieu: 'Séjour' },
+    { id: 'accueil', titre: 'Le Trésor de Caroline', lieu: 'Séjour' },
     {
       id: 'blind', titre: 'Acte 1 · Le Blind Test du Château de Dammarie-lès-Lys', lieu: 'Séjour',
       texte: "Lancez chaque extrait sur l'enceinte, puis répondez. Devant chaque réponse, il y a une lettre : chaque bonne réponse vous en donne une.",
@@ -2902,7 +2902,7 @@ var qrcode = function() {
     var i = etat.etape, et = ETAPES[i];
     var carte = el('section', 'carte');
     if (!etat.demarre) {
-      carte.appendChild(el('h1', 'titre', 'Le Terrier de Caroline'));
+      carte.appendChild(el('h1', 'titre', 'Le Trésor de Caroline'));
       carte.appendChild(el('p', null, 'Restez bien assis : le Père Noël va lancer la partie depuis la télé…'));
       main.appendChild(carte); majChrono(); rendreConnexion(); return;
     }
@@ -2985,7 +2985,7 @@ var qrcode = function() {
     if (!ecranActive) {
       app.textContent = '';
       var c = el('section', 'activer');
-      c.appendChild(el('h1', 'titre grand', 'Le Terrier de Caroline'));
+      c.appendChild(el('h1', 'titre grand', 'Le Trésor de Caroline'));
       c.appendChild(el('p', null, 'Écran maître de la télé'));
       var b = el('button', 'bouton', '▶ Activer l\'écran (son et vidéo)');
       b.addEventListener('click', function () {
@@ -3007,7 +3007,7 @@ var qrcode = function() {
 
     if (!etat.demarre) {
       var acc = el('section', 'tv-accueil');
-      acc.appendChild(el('h1', 'titre grand', 'Le Terrier de Caroline'));
+      acc.appendChild(el('h1', 'titre grand', 'Le Trésor de Caroline'));
       acc.appendChild(el('p', 'tv-sous', 'Scannez le QR code avec votre téléphone pour rejoindre la tribu'));
       var qr = qrSvg(urlJoueur(), 10); if (qr) acc.appendChild(qr);
       acc.appendChild(el('p', 'petit', urlJoueur()));
