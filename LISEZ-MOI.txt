@@ -1,0 +1,61 @@
+LE TERRIER DE CAROLINE — mode d'emploi du site
+=================================================
+
+Le dossier contient tout le site : index.html et le dossier « videos ».
+Aucun compte n'est nécessaire pour les joueurs. Les téléphones, la télé et
+le téléphone de Guillaume se synchronisent via le service gratuit ntfy.sh.
+
+
+1. METTRE LE SITE EN LIGNE (une seule fois)
+-------------------------------------------
+Avec Vercel (le même compte que pour remote-ai-jobs) :
+  - ouvrir un terminal dans ce dossier, puis taper :  npx vercel deploy --prod
+  - ou demander à Antigravity de « déployer ce dossier statique sur Vercel ».
+Vercel donne une adresse du type  https://terrier-caroline.vercel.app
+
+
+2. LES TROIS LIENS
+------------------
+  Joueurs (QR code)  :  https://VOTRE-ADRESSE/
+  Télé du salon      :  https://VOTRE-ADRESSE/?r=tv
+  Guillaume (MJ)     :  https://VOTRE-ADRESSE/?r=mj      mot de passe : noel
+
+Sur la télé : ouvrir le lien télé dans le navigateur, puis appuyer sur
+« Activer l'écran » avec la télécommande (indispensable pour le son).
+Le QR code des joueurs s'affiche ensuite tout seul sur la télé.
+
+
+3. FAIRE UN ESSAI AVANT LE 27
+-----------------------------
+Pour tester sans toucher à la vraie partie, ajouter  &t=essai  aux liens :
+  https://VOTRE-ADRESSE/?t=essai   (et ?r=tv&t=essai, ?r=mj&t=essai)
+Le jour J, utiliser les liens normaux et appuyer une fois sur
+« Nouvelle partie » dans l'espace MJ avant l'arrivée des invités.
+Le service gratuit limite le nombre de messages par jour : éviter les
+longs essais le 27 lui-même.
+
+
+4. LE DÉROULÉ CÔTÉ GUILLAUME
+----------------------------
+  1. Télé : lien télé ouvert, « Activer l'écran ».
+  2. Espace MJ : « Lancer la vidéo du Père Noël ».
+  3. À la fin de la vidéo, le QR code apparaît : chacun scanne et choisit son prénom.
+  4. Espace MJ : « Démarrer le chrono ».
+  5. Pendant le jeu : les demandes d'indice arrivent en haut de l'espace MJ.
+     Boutons utiles : « Valider l'épreuve » (si un code bloque),
+     « 3e flash allumé (−30) », message libre à tous les écrans.
+  6. Acte 2 : à la 3e question gagnée, allumer le salon à la télécommande.
+  7. Quand les cadeaux sont au pied du sapin : « Lancer la vidéo de fin de Caroline ».
+
+
+5. LES CODES (pour Guillaume uniquement)
+----------------------------------------
+  Blind Test ........ STAR AC (avec l'espace)
+  Sapin ............. SALLE DE DOUCHE
+  Infirmerie ........ OLIVIA
+  Chambre d'Olivia .. TERRIER   (NID = piège, −30)
+  Sous-sol .......... REVEILLON (après les 12 « OK, trouvé ! »)
+  Une seule tribu ... 3 questions gagnées
+  Grand Conseil ..... FEERIE
+  Salle du trésor ... 2209
+Les accents et les majuscules n'ont pas d'importance.
