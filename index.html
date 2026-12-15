@@ -51,6 +51,7 @@ main.tv{max-width:1500px;padding:22px 40px}
 .choix{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .choix-j{display:flex;flex-direction:column;align-items:flex-start;text-align:left;margin:0}
 .choix-j small{font-weight:600;opacity:.85}
+.choix-j .talent{font-size:.8em;font-weight:500;opacity:.75;margin-top:4px;line-height:1.25}
 .succes{background:linear-gradient(135deg,#2f6b45,#1d4a2f);border:2px solid #8fe0aa;border-radius:16px;padding:14px 18px;margin:14px 0;animation:apparait .6s ease}
 .succes-titre{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:1.7rem;color:#fff}
 .succes-mot strong{font-size:1.5rem;color:var(--or);letter-spacing:2px}
@@ -108,6 +109,8 @@ main.tv{max-width:1500px;padding:22px 40px}
 .role-tv{font-size:20px}
 .role-tv .haut{padding:10px 40px}.role-tv .chrono{font-size:3rem}.role-tv .score{font-size:1.6rem}
 @media (prefers-reduced-motion:reduce){.neige,.ampoule{animation:none}}
+
+.tv-image{display:block;margin:12px auto 0;max-width:100%;max-height:calc(100vh - 300px);border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 
 </style>
 </head>
@@ -2432,11 +2435,11 @@ var qrcode = function() {
 
   // ---------------------------------------------------------------- contenu
   var JOUEURS = [
-    { id: 'laurine', nom: 'Laurine', surnom: 'Morue Aînée' },
-    { id: 'anais', nom: 'Anaïs', surnom: 'Morue Pref' },
-    { id: 'stacy', nom: 'Stacy', surnom: 'Morue Stass' },
-    { id: 'maxence', nom: 'Maxence', surnom: 'le Prétendant Motard' },
-    { id: 'rafael', nom: 'Rafael', surnom: 'le Prétendant Pilote' }
+    { id: 'laurine', nom: 'Laurine', surnom: 'Morue Aînée', talent: "L'amour est dans le pré et déco" },
+    { id: 'anais', nom: 'Anaïs', surnom: 'Morue Pref', talent: 'Gryffondor et Mémé le Doudou' },
+    { id: 'stacy', nom: 'Stacy', surnom: 'Morue Stass', talent: 'Serpentard et maladresse légendaire' },
+    { id: 'maxence', nom: 'Maxence', surnom: 'le Prétendant Motard', talent: 'Moto et bricolage' },
+    { id: 'rafael', nom: 'Rafael', surnom: 'le Prétendant Pilote de F1', talent: 'F1 et Ferrari' }
   ];
 
   var BLIND = [
@@ -2460,7 +2463,7 @@ var qrcode = function() {
     "Là où l'énergie attend sagement son tour.",
     'Dans une boîte qui ne contient ni chocolats ni bijoux, mais des outils.',
     "Coincée dans les mâchoires d'un outil qui serre très fort.",
-    'Tout en bas, mais en dessous : là où personne ne pose jamais le pied.'
+    'Tout en bas, mais en dessous de la dernière étape avant le sol.'
   ];
 
   var TRIBU = [
@@ -2488,7 +2491,6 @@ var qrcode = function() {
     { id: 'accueil', titre: 'Le Trésor de Caroline', lieu: 'Séjour' },
     {
       id: 'blind', titre: 'Acte 1 · Le Blind Test du Château de Dammarie-lès-Lys', lieu: 'Séjour',
-      texte: "Lancez chaque extrait sur l'enceinte, puis répondez. Devant chaque réponse, il y a une lettre : chaque bonne réponse vous en donne une.",
       code: 'STAR AC', espace: true, mot: 'ÉTINCELLE',
       apres: 'Laurine, ta prochaine épreuve est cachée derrière la télé depuis le début de la soirée.',
       indices: ['Chaque bonne réponse vous donne une lettre.', "6 lettres : le petit nom de l'émission que vous adorez.", 'Le code est STAR AC, avec un espace.']
@@ -2502,7 +2504,7 @@ var qrcode = function() {
     },
     {
       id: 'infirmerie', titre: "Mission 2 · L'infirmerie de Caroline", lieu: 'Salle de douche du couloir',
-      texte: "Laurine, secrétaire médicale, distribue les ordonnances. Lisez-les, reconstituez la posologie, et fouillez l'infirmerie : boîtes, murs, sol… Puis rangez vos gélules dans le pilulier.",
+      texte: "Laurine, secrétaire médicale, distribue les ordonnances. Lisez-les, reconstituez la posologie, et fouillez l'infirmerie : boîtes, murs, sol… Puis rangez vos gélules dans le bon ordre.",
       code: 'OLIVIA', mot: 'ÉTOILE',
       apres: "Montez dans la chambre d'Olivia : à 11 ans, c'est la plus jeune sorcière de la famille.",
       indices: ['Il y a 7 étiquettes du soir : cherchez aussi par terre et sur les murs.', 'Lisez de dimanche à lundi, et pas de gélule le mercredi.', 'Le code est OLIVIA.']
@@ -2533,12 +2535,12 @@ var qrcode = function() {
       id: 'conseil', titre: 'Le Grand Conseil de Caroline', lieu: 'Salon',
       texte: 'Ce qui rend Noël magique.',
       code: 'FEERIE',
-      apres: 'Pour ouvrir la porte de la salle du trésor, comptez toutes les lettres de vos 6 mots-clés, puis multipliez ce nombre par lui-même.',
+      apres: 'Pour ouvrir la porte de la salle du trésor, comptez toutes les lettres de vos 6 mots-clés, puis multipliez ce nombre par lui-même. Calculatrice interdite !',
       indices: ['Certains de ces mots, vous les avez gagnés ce soir.', 'Ne gardez que vos 6 mots, et regardez leur première lettre.', 'Le code est FÉERIE.']
     },
     {
       id: 'cadenas', titre: 'Le cadenas de la salle du trésor', lieu: 'Porte de la salle du trésor',
-      texte: 'Pour ouvrir la porte de la salle du trésor, comptez toutes les lettres de vos 6 mots-clés, puis multipliez ce nombre par lui-même. Quand le cadenas s\'ouvre, entrez la combinaison ici.',
+      texte: 'Pour ouvrir la porte de la salle du trésor, comptez toutes les lettres de vos 6 mots-clés, puis multipliez ce nombre par lui-même. Calculatrice interdite ! Quand le cadenas s\'ouvre, entrez la combinaison ici.',
       code: '2209',
       apres: 'La salle du trésor est ouverte ! Remontez tous les cadeaux au pied du sapin, puis installez-vous au salon.',
       indices: ['Comptez bien chaque lettre, accents compris.', 'Il y a 47 lettres en tout : 47 × 47.', 'Le code est 2209.']
@@ -2880,7 +2882,7 @@ var qrcode = function() {
       var g = el('div', 'choix');
       JOUEURS.forEach(function (j) {
         var b = el('button', 'bouton choix-j');
-        b.appendChild(el('strong', null, j.nom)); b.appendChild(el('small', null, j.surnom));
+        b.appendChild(el('strong', null, j.nom)); b.appendChild(el('small', null, j.surnom.charAt(0).toUpperCase() + j.surnom.slice(1))); b.appendChild(el('span', 'talent', j.talent));
         b.addEventListener('click', function () { lsSet('terrier-joueur', j.id); rendre(); });
         g.appendChild(b);
       });
@@ -3008,9 +3010,8 @@ var qrcode = function() {
     if (!etat.demarre) {
       var acc = el('section', 'tv-accueil');
       acc.appendChild(el('h1', 'titre grand', 'Le Trésor de Caroline'));
-      acc.appendChild(el('p', 'tv-sous', 'Scannez le QR code avec votre téléphone pour rejoindre la tribu'));
-      var qr = qrSvg(urlJoueur(), 10); if (qr) acc.appendChild(qr);
-      acc.appendChild(el('p', 'petit', urlJoueur()));
+      var img = el('img', 'tv-image'); img.src = 'images/accueil.jpg'; img.alt = 'Le Père Noël et Caroline au coin du feu';
+      acc.appendChild(img);
       main.appendChild(acc); majChrono(); rendreConnexion(); return;
     }
 
