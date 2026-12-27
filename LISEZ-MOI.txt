@@ -3,7 +3,7 @@ LE TRÉSOR DE CAROLINE — mode d'emploi du site
 
 Le dossier contient tout le site : index.html et le dossier « videos ».
 Aucun compte n'est nécessaire pour les joueurs. Les téléphones, la télé et
-le téléphone de Guillaume se synchronisent via le service gratuit ntfy.sh.
+le téléphone de Guillaume se synchronisent via deux serveurs MQTT publics gratuits (broker.emqx.io et broker.hivemq.com), en parallèle.
 
 
 1. METTRE LE SITE EN LIGNE (une seule fois)
